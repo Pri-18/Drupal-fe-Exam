@@ -1,0 +1,96 @@
+@use '../abstracts/variables' as var;
+
+.movie-modal {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  background-color: var.$popup-bg;
+  color: var.$popup-text-color;
+  font-weight: 500;
+
+  &__img {
+    height: 200px;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      display: block;
+      inset: 0;
+      background-color: red;
+      background: linear-gradient(to right, #1e1e1e75, #1e1e1ebd, #1e1e1ee8, #1e1e1e);
+    }
+
+    img {
+      height: 100%;
+    }
+  }
+
+  &__cta-icons {
+    position: absolute;
+    top: 0;
+    left: 5px;
+    top: 2px;
+    z-index: 1;
+
+    i {
+      margin-right: var.$space-sm;
+      cursor: pointer;
+      color: #fff;
+    }
+  }
+
+  .btn-close {
+    position: absolute;
+    top: -18px;
+    right: -12px;
+    filter: invert(1);
+  }
+
+  &__title {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 800;
+  }
+
+  &__body {
+    padding: 0.2rem;
+  }
+
+  &__date {
+    font-size: var.$font-sm;
+    margin-bottom: var.$space-lg;
+    color: var.$popup-blue;
+    font-weight: 600;
+  }
+
+  &__desc {
+    font-size: var.$font-md;
+  }
+
+  &__view {
+    display: inline-block;
+    margin-top: var.$space-sm;
+    padding: .5rem 2.2rem;
+    border: 2px solid #fff;
+    color: #fff;
+    text-decoration: none;
+    font-size: var.$font-sm;
+    transition: all .3s ease;
+
+    i {
+      margin-right: var.$space-xs;
+    }
+  }
+
+}
+
+
+@media (min-width: var.$breakpoint-sm) {
+  .modal-dialog {
+    max-width: 650px;
+    width: 650px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+}

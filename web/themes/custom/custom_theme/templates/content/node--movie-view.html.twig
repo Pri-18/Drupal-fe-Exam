@@ -77,11 +77,11 @@
 <div class="movie_card">
 
 	<div class="movie_card__img">
-    {{ content.field_movie_image }}
+		{{ content.field_movie_image }}
 		<h3 class="movie_card__title">
 			{{ node.label }}
 		</h3>
-		<div class="movie_card__overlay">
+		<div class="movie_card__overlay" data-bs-toggle="modal" data-bs-target="#movieModal-{{ node.id }}">
 
 			<div class="movie_card__overlay__left">
 				<p class="movie_card__overlay__venue">
@@ -102,4 +102,35 @@
 		</div>
 	</div>
 
+</div>
+
+<div class="modal fade" id="movieModal-{{ node.id }}" tabindex="-1" aria-hidden="true">
+	<div class="modal-dialog modal-dialog-centered">
+		<div class="modal-content movie-modal">
+			<button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+
+			<div class="modal-img movie-modal__img">
+				<img src="{{ file_url(node.field_movie_image.entity.uri.value) }}" class="mb-3" width="300" height="200">
+        <div class="movie-modal__cta-icons">
+          <i class="fa-solid fa-heart" style="color: #fff;"></i>
+          <i class="fa-solid fa-message" style="color: #fff;"></i>
+          <i class="fa-solid fa-share-nodes" style="color: #fff;"></i>
+        </div>
+			</div>
+
+			<div class="modal-body movie-modal__body">
+				<h5 class="modal-title movie-modal__title">{{ node.label }}</h5>
+				<p class="movie-modal__date">
+					{{ node.field_release_date.value }}
+				</p>
+
+				<p class="movie-modal__desc">
+					{{ node.body.value|striptags }}
+				</p>
+				<a class="movie-modal__view" target="_blank" href={{ path('entity.node.canonical', {'node': node.id} ) }}>
+        <i class="fa-solid fa-play" style="color: #ffffff;"></i>
+        Watch Trailer</a>
+			</div>
+		</div>
+	</div>
 </div>
