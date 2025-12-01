@@ -1,0 +1,15 @@
+uuid: 03d2704c-287f-470f-9371-4ba5abae7c49
+langcode: en
+status: true
+dependencies: {  }
+name: banner_lg_2x
+label: banner_lg_2x
+effects:
+  25390a2c-2936-4ac0-88d1-9f0612998f86:
+    uuid: 25390a2c-2936-4ac0-88d1-9f0612998f86
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 2400
+      height: 1000
+      anchor: center-center

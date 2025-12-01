@@ -1,0 +1,15 @@
+uuid: 174238ba-72e2-4a0d-ab66-5925d7762b2f
+langcode: en
+status: true
+dependencies: {  }
+name: movie_card
+label: 'Movie card'
+effects:
+  bd4c0988-3428-4b1e-8be1-d92c349f5cc1:
+    uuid: bd4c0988-3428-4b1e-8be1-d92c349f5cc1
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 600
+      height: 320
+      anchor: center-center

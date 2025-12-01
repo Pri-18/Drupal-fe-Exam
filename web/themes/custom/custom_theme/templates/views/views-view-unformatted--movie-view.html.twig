@@ -1,0 +1,26 @@
+{% if title %}
+  <h3>{{ title }}</h3>
+{% endif %}
+
+<div class="container movie-grid">
+  <div class="row g-4 my-4">
+
+    {% for row in rows %}
+      {% set i = loop.index %}
+
+      {% if i <= 3 %}
+        {% set col_class = 'col-md-4' %}
+      {% elseif i <= 5 %}
+        {% set col_class = 'col-md-6' %}
+      {% else %}
+        {% set col_class = 'col-md-3' %}
+      {% endif %}
+
+      <div{{ row.attributes.addClass(['movie-card-wrapper', 'col-12', col_class]) }}>
+        {{ row.content }}
+      </div>
+
+    {% endfor %}
+
+  </div>
+</div>

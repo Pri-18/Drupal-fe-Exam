@@ -1,0 +1,21 @@
+uuid: d0793518-c50a-4f91-bbd3-6ed8452292b1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_release_date
+    - node.type.movies
+  module:
+    - datetime
+id: node.movies.field_release_date
+field_name: field_release_date
+entity_type: node
+bundle: movies
+label: 'Release Date'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

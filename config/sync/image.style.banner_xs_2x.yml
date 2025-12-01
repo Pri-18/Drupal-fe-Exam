@@ -1,0 +1,15 @@
+uuid: f4b48dfe-04e5-4258-a61e-0cac9a31dc35
+langcode: en
+status: true
+dependencies: {  }
+name: banner_xs_2x
+label: 'banner xs 2x'
+effects:
+  6eeb3e21-7770-4c95-993e-342d94df97f5:
+    uuid: 6eeb3e21-7770-4c95-993e-342d94df97f5
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1200
+      height: 700
+      anchor: center-center

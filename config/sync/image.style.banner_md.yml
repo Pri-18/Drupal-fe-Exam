@@ -1,0 +1,15 @@
+uuid: e54bcd85-d51e-4322-a70f-c4f7ba04e621
+langcode: en
+status: true
+dependencies: {  }
+name: banner_md
+label: 'banner md'
+effects:
+  6f5a7ae0-97fc-4109-80cd-0aedde38dd81:
+    uuid: 6f5a7ae0-97fc-4109-80cd-0aedde38dd81
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1905
+      height: 750
+      anchor: center-center

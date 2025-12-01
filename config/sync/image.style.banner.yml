@@ -1,0 +1,15 @@
+uuid: 99f05495-6f25-4483-b8eb-b4a8d2d10445
+langcode: en
+status: true
+dependencies: {  }
+name: banner
+label: banner
+effects:
+  63ad2285-3d28-44f4-9eb1-2f669f7a652b:
+    uuid: 63ad2285-3d28-44f4-9eb1-2f669f7a652b
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1905
+      height: 750
+      anchor: center-center

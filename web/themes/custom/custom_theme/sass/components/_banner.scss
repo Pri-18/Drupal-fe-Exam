@@ -1,0 +1,159 @@
+@use '../abstracts/variables' as var;
+
+.movie-banner {
+  position: relative;
+  min-height: 95vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  &__image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: #00000073;
+      z-index: 1;
+    }
+  }
+
+  &__content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: var.$bg-color;
+    padding: 20px;
+
+    .movie-banner__description {
+      font-size: 1.6rem;
+      font-weight: 300;
+      margin-bottom: var.$space-xs;
+      opacity: 0.6;
+      font-style: italic;
+    }
+
+    .movie-banner__title {
+      font-size: var.$font-xl;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 25px;
+      text-transform: uppercase;
+    }
+
+    .cta a {
+      display: inline-block;
+      padding: var.$space-xs var.$space-md;
+      border: 2px solid #fff;
+      color: var.$bg-color;
+      text-decoration: none;
+      font-size: var.$font-md;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: var.$bg-color;
+        color: var.$text-color;
+      }
+    }
+  }
+
+  @media (max-width: var.$breakpoint-lg) {
+    height: 80vh;
+
+    &__content {
+      .movie-banner__title {
+        font-size: 2.8rem;
+      }
+
+      .movie-banner__description {
+        font-size: var.$font-lg;
+      }
+    }
+  }
+
+  @media (max-width: var.$breakpoint-md) {
+    height: 70vh;
+
+    &__content {
+
+      .movie-banner__description {
+        font-size: var.$font-md;
+      }
+    }
+  }
+
+  @media (max-width: var.$breakpoint-sm) {
+    height: 65vh;
+
+    &__content {
+      padding: var.$space-xs;
+
+      .movie-banner__description {
+        font-size: var.$font-md;
+      }
+
+      .cta a {
+        padding: var.$space-xs var.$space-sm;
+        font-size: 0.9rem;
+      }
+    }
+  }
+}
+
+.slick-prev,
+.slick-next {
+  z-index: 10;
+
+  &::before {
+    font-size: 2rem !important;
+  }
+
+
+  @media (max-width: var.$breakpoint-sm) {
+    display: none !important;
+  }
+}
+
+.slick-prev {
+  left: 20px !important;
+}
+
+.slick-next {
+  right: 20px !important;
+}
+
+.slick-next:before,
+.slick-prev:before {
+  display: none;
+}
+
+.fa-chevron-left:before,
+.fa-chevron-right:before {
+  font-size: 2rem;
+  color: white;
+}
+
+.slick-dots {
+  bottom: var.$space-sm !important;
+
+  li.slick-active button:before {
+    background: var.$accent-color;
+  }
+
+  li button:before {
+    content: '' !important;
+    background: var.$bg-color;
+    height: 0.25rem !important;
+  }
+}

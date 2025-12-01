@@ -1,0 +1,15 @@
+uuid: e389cb1e-800b-4f58-bd87-8216d0d7d2e6
+langcode: en
+status: true
+dependencies: {  }
+name: banner_xl
+label: 'banner xl'
+effects:
+  1f7f04d3-d966-43a5-9fed-f6460f6f612e:
+    uuid: 1f7f04d3-d966-43a5-9fed-f6460f6f612e
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1400
+      height: 550
+      anchor: center-center

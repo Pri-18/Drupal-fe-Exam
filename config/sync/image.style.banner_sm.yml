@@ -1,0 +1,15 @@
+uuid: 2415ff53-47b2-4df9-96eb-e8df276a2329
+langcode: en
+status: true
+dependencies: {  }
+name: banner_sm
+label: 'banner sm'
+effects:
+  b63b8557-6cd1-4614-9174-517ce461d42b:
+    uuid: b63b8557-6cd1-4614-9174-517ce461d42b
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 800
+      height: 400
+      anchor: center-center

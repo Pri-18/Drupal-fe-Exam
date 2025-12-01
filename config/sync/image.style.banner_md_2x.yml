@@ -1,0 +1,15 @@
+uuid: cddbe81a-5083-40e4-861c-68f66105ae70
+langcode: en
+status: true
+dependencies: {  }
+name: banner_md_2x
+label: 'banner md 2x'
+effects:
+  74e1b687-19e1-4dd5-84b3-4ad9e82a9386:
+    uuid: 74e1b687-19e1-4dd5-84b3-4ad9e82a9386
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 2000
+      height: 900
+      anchor: center-center

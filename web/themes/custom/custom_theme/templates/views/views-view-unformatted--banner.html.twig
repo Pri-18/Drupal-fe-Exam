@@ -1,0 +1,9 @@
+{{ attach_library('custom_theme/slick') }}
+
+<div class="banner-slider">
+  {% for row in rows %}
+    <div class="slide">
+      {{ row.content }}
+    </div>
+  {% endfor %}
+</div>
