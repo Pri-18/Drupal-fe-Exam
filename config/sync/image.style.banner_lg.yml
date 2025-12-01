@@ -1,0 +1,15 @@
+uuid: 48cb3809-232a-4aab-8673-a6eaa74a8325
+langcode: en
+status: true
+dependencies: {  }
+name: banner_lg
+label: banner_lg
+effects:
+  9707950a-0ed5-4c59-9a50-c6d3708c7ae7:
+    uuid: 9707950a-0ed5-4c59-9a50-c6d3708c7ae7
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1200
+      height: 500
+      anchor: center-center

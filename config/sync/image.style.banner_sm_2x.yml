@@ -1,0 +1,15 @@
+uuid: 32ea17c3-563b-4220-87b9-20bea713ae8b
+langcode: en
+status: true
+dependencies: {  }
+name: banner_sm_2x
+label: 'banner sm 2x'
+effects:
+  cb8184b0-00c7-41ce-bd1c-aaee315cfd18:
+    uuid: cb8184b0-00c7-41ce-bd1c-aaee315cfd18
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1600
+      height: 800
+      anchor: center-center

@@ -1,0 +1,18 @@
+uuid: 7f0a6c66-b6c6-4807-9956-b206c6e0f40c
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: movies
+type: movies
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

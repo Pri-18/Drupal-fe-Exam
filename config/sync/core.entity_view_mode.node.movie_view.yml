@@ -1,0 +1,11 @@
+uuid: ed322772-fc0a-4c59-b181-08abd879cba1
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.movie_view
+label: 'movie view'
+description: ''
+targetEntityType: node
+cache: true

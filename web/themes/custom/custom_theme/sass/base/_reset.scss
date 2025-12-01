@@ -1,0 +1,46 @@
+@use '../abstracts/variables' as var;
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var.$font-base;
+  font-size: var.$font-md;
+}
+
+body {
+  color: var.$text-color;
+  background-color: var.$bg-color;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s ease;
+
+  &:hover,
+  &:focus {
+    color: var.$accent-color;
+  }
+}
+
+h1 {
+  font-weight: 800;
+}
+
+p {
+  margin: 0;
+}

@@ -1,0 +1,73 @@
+uuid: b6a88db3-0aa0-4c22-8371-af4a775c6492
+langcode: en
+status: true
+dependencies:
+  config:
+    - image.style.banner
+    - image.style.banner_lg
+    - image.style.banner_lg_2x
+    - image.style.banner_md
+    - image.style.banner_md_2x
+    - image.style.banner_sm
+    - image.style.banner_sm_2x
+    - image.style.banner_xl
+    - image.style.banner_xl_2x
+    - image.style.banner_xs
+    - image.style.banner_xs_2x
+  theme:
+    - custom_theme
+id: banner_responsive_image
+label: 'banner responsive image'
+image_style_mappings:
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_xs
+    breakpoint_id: custom_theme.xsmall
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_xs_2x
+    breakpoint_id: custom_theme.xsmall
+    multiplier: 2x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_sm
+    breakpoint_id: custom_theme.small
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_sm_2x
+    breakpoint_id: custom_theme.small
+    multiplier: 2x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_md
+    breakpoint_id: custom_theme.medium
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_md_2x
+    breakpoint_id: custom_theme.medium
+    multiplier: 2x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_lg
+    breakpoint_id: custom_theme.large
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_lg_2x
+    breakpoint_id: custom_theme.large
+    multiplier: 2x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_xl
+    breakpoint_id: custom_theme.xlarge
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_xl_2x
+    breakpoint_id: custom_theme.xlarge
+    multiplier: 2x
+breakpoint_group: custom_theme
+fallback_image_style: banner
